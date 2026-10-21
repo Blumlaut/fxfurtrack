@@ -1,5 +1,5 @@
 # Use Node.js image
-FROM node:24
+FROM node:24.22.1
 
 # Set working directory
 WORKDIR /app
